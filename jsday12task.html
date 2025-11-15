@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let red_btn=document.createElement("button")
+        red_btn.innerHTML="Red"
+        red_btn.onclick=function Red(){
+            let a=document.createElement("div")
+            a.style.width="115px"
+            a.style.height="100px"
+            a.style.backgroundColor="Red"
+            a.style.margin="10px"
+            a.style.display="flex"
+            a.style.position="relative"
+            a.style.flexWrap="wrap"
+            a.style.borderRadius="10px"
+            let icon_ele=document.createElement("icon")
+            icon_ele.innerHTML="&times"
+            icon_ele.style.position="absolute"
+            icon_ele.style.color="white"
+            icon_ele.style.right="12px"
+            document.body.appendChild(a)
+            a.append(icon_ele)
+        }
+        let green_btn=document.createElement("button")
+        green_btn.innerHTML="Green"
+        green_btn.onclick=function Red(){
+            let b=document.createElement("div")
+            b.style.width="115px"
+            b.style.height="100px"
+            b.style.backgroundColor="green"
+            b.style.margin="10px"
+            b.style.display="flex"
+            b.style.flexWrap="wrap"
+            b.style.position="relative"
+            b.style.borderRadius="10px"
+            let icon_ele=document.createElement("icon")
+            icon_ele.innerHTML="&times"
+            icon_ele.style.position="absolute"
+            icon_ele.style.color="white"
+            icon_ele.style.right="12px"
+            document.body.appendChild(b)
+            b.append(icon_ele)
+        }
+        let blue_btn=document.createElement("button")
+        blue_btn.innerHTML="Blue"
+        blue_btn.onclick=function Blue(){
+            let c=document.createElement("div")
+            c.style.width="115px"
+            c.style.height="100px"
+            c.style.backgroundColor="Blue"
+            c.style.margin="10px"
+            c.style.display="flex"
+            c.style.flexWrap="wrap"
+            c.style.position="relative"
+            c.style.borderRadius="10px"
+            let icon_ele=document.createElement("icon")
+            icon_ele.innerHTML="&times"
+            icon_ele.style.position="absolute"
+            icon_ele.style.color="white"
+            icon_ele.style.right="12px"
+            document.body.appendChild(c)
+            c.append(icon_ele)
+        }
+        let yellow_btn=document.createElement("button")
+        yellow_btn.innerHTML="Yellow"
+        yellow_btn.onclick=function yellow(){
+            let d=document.createElement("div")
+            d.style.width="115px"
+            d.style.height="100px"
+            d.style.backgroundColor="yellow"
+            d.style.margin="10px"
+            d.style.display="flex"
+            d.style.flexWrap="wrap"
+            d.style.position="relative"
+            d.style.borderRadius="10px"
+            let icon_ele=document.createElement("icon")
+            icon_ele.innerHTML="&times"
+            icon_ele.style.position="absolute"
+            icon_ele.style.color="white"
+            icon_ele.style.right="12px"
+            document.body.appendChild(d)
+            d.append(icon_ele)
+        }
+        let pink_btn=document.createElement("button")
+        pink_btn.innerHTML="Pink"
+        pink_btn.onclick=function pink(){
+            let e=document.createElement("div")
+            e.style.width="115px"
+            e.style.height="100px"
+            e.style.backgroundColor="pink"
+            e.style.margin="10px"
+            e.style.display="flex"
+            e.style.flexWrap="wrap"
+            e.style.position="relative"
+            e.style.borderRadius="10px"
+            let icon_ele=document.createElement("icon")
+            icon_ele.innerHTML="&times"
+            icon_ele.style.position="absolute"
+            icon_ele.style.color="white"
+            icon_ele.style.right="12px"
+            document.body.appendChild(e)
+            e.append(icon_ele)
+        }
+        let clear_btn=document.createElement("button")
+        clear_btn.innerHTML="Clear All"
+        clear_btn.onclick=function clear(){
+            document.body.removeChild(red_btn)
+            document.body.removeChild(green_btn)
+            document.body.removeChild(blue_btn)
+            document.body.removeChild(yellow_btn)
+            document.body.removeChild(pink_btn)
+            document.body.removeChild(e)
+            
+        }
+        red_btn.style.fontSize="20px"
+        red_btn.style.color="White"
+        red_btn.style.padding="20px 40px"
+        red_btn.style.backgroundColor="RED"
+        red_btn.style.border="none"
+        red_btn.style.borderRadius="10px"
+        red_btn.style.margin="10px"
+        green_btn.style.fontSize="20px"
+        green_btn.style.color="White"
+        green_btn.style.padding="20px 40px"
+        green_btn.style.backgroundColor="GREEN"
+        green_btn.style.border="none"
+        green_btn.style.borderRadius="10px"
+        green_btn.style.margin="10px"
+        blue_btn.style.fontSize="20px"
+        blue_btn.style.color="White"
+        blue_btn.style.padding="20px 40px"
+        blue_btn.style.backgroundColor="BLUE"
+        blue_btn.style.border="none"
+        blue_btn.style.borderRadius="10px"
+        blue_btn.style.margin="10px"
+        yellow_btn.style.fontSize="20px"
+        yellow_btn.style.color="White"
+        yellow_btn.style.padding="20px 40px"
+        yellow_btn.style.backgroundColor="YELLOW"
+        yellow_btn.style.border="none"
+        yellow_btn.style.borderRadius="10px"
+        yellow_btn.style.margin="10px"
+        pink_btn.style.fontSize="20px"
+        pink_btn.style.color="White"
+        pink_btn.style.padding="20px 40px"
+        pink_btn.style.backgroundColor="PINK"
+        pink_btn.style.border="none"
+        pink_btn.style.borderRadius="10px"
+        pink_btn.style.margin="10px"
+        clear_btn.style.fontSize="20px"
+        clear_btn.style.color="black"
+        clear_btn.style.padding="20px 40px"
+        clear_btn.style.borderRadius="10px"
+        clear_btn.style.margin="10px"
+        clear_btn.style.border="none"
+        document.body.append(red_btn,green_btn,blue_btn,yellow_btn,pink_btn,clear_btn)
+        
+    </script>
+</body>
+</html>
